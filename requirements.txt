@@ -1,0 +1,8 @@
+# Qiskit version advertised in the original notebook documentation.
+qiskit==1.4.1
+qiskit-aer
+numpy
+matplotlib
+networkx
+pylatexenc
+notebook
